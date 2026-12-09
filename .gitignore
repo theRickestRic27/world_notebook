@@ -1,0 +1,15 @@
+# Gradle build outputs and caches
+.gradle/
+build/
+out/
+
+# Minecraft and Fabric run directories
+run/
+runs/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.jks
+*.keystore
